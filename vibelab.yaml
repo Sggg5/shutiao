@@ -1,0 +1,34 @@
+app:
+  id: "7722395540281032744"
+  name: 薯条建筑师
+  slogan: 在混合现实餐盘上抓薯条搭高塔，迎风稳住 5 秒！
+  description: >-
+    「薯条建筑师 FriesCraft Spatial」是一款基于 PICO Spatial SDK 原生开发的 3D 物理搭建空间应用。 在混合现实中，你可以看到光泽感红餐桌、米白餐盘以及 5 个扇形摆放的 3D 食材小盘子（短/中/长薯条、酥脆麦乐鸡、焦香牛肉饼）。 支持 PICO OS 6 眼动注视高亮、单手捏合直接抓取与手腕姿态旋转、整桌拖动及双手水平旋转。 内置三大模式：12 种预设造型的「灵感图鉴」、带蓝图对照与实时稳定度统计的「自由搭」、以及限定薯条预算与阵风干扰的「高塔挑战」（达标并稳住 5 秒获胜）。 注：本项目为独立创意作品，参考自开源项目 yuzhang-zhong/mcd-fries-architect，非麦当劳官方产品。
+  tags:
+    - vibelab_server_vibe_app_tag_casual_puzzle
+  category: game
+  icon: assets/app_icon.jpg
+  landscape: assets/landscape.jpg
+  detail_images:
+    - assets/detail_1.jpg
+    - assets/detail_2.jpg
+    - assets/detail_3.jpg
+    - assets/detail_4.jpg
+    - assets/detail_5.jpg
+  videos: []
+version:
+  name: 1.0.0
+  notes: >-
+    首个原生 PICO OS 6 Volumetric 版本发布：包含全套 5 个真实纹理 3D 模型（红餐桌、米白餐盘、平滑倒角薯条、麦乐鸡、牛肉饼）， 支持 12 种预设图鉴、自由搭建物理沙盒、三档阵风高塔挑战、PICO OS 6 原生毛玻璃面板、右侧 3D 食材小盘子眼动+手势抓放及双手水平旋转整桌。
+build:
+  repo_url: https://github.com/Sggg5/shutiao
+  repo_visibility: public
+  tech_stack: android_spatial
+  ai_tool: Antigravity
+  ai_model: Gemini
+  features:
+    - hand_tracking
+    - eye_tracking
+    - mixed_reality
+    - controller_support
+  teammates: []

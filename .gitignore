@@ -32,3 +32,8 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# PICO VibeLab local state and publishing workspace
+.vibelab/
+/assets/
+.vibelab/
